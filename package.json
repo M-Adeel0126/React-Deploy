@@ -1,8 +1,10 @@
 {
+  "homepage": "https://github.com/M-Adeel0126/React-Deploy.git",
   "name": "my-app",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
@@ -10,6 +12,7 @@
     "start": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "deploy": "gh-pages -d dist",
     "test": "vitest run"
   },
   "devDependencies": {
